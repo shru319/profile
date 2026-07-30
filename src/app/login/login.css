@@ -1,0 +1,33 @@
+.box{
+
+width:320px;
+margin:100px auto;
+padding:20px;
+box-shadow:0 0 8px gray;
+text-align:center;
+
+}
+
+input{
+
+width:90%;
+padding:10px;
+margin:10px;
+
+}
+
+button{
+
+width:95%;
+padding:10px;
+background:blue;
+color:white;
+border:none;
+
+}
+button:hover{
+    background:darkblue;
+}
+a{
+    text-decoration:none;
+}
