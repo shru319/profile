@@ -23,28 +23,39 @@ export class RegisterComponent{
     private router:Router
   ){}
 
-  register(){
-    console.log("Name:", this.name);
-    console.log("Email:", this.email);
-    console.log("Password:", this.password);
+  register() {
 
-    if (this.name.trim() ==='' || 
-    this.email.trim()=== '' || 
-    this.password.trim()=== ''){
-      alert('Please fill all fields');
-      return;
-    }
-
-    this.auth.register({
-      name:this.name,
-      email:this.email,
-      password:this.password
-    });
-
-    alert("Registration Successful");
-
-    this.router.navigate(['/login']);
-
+  if (!this.name || !this.email || !this.password) {
+    alert("Please fill all fields");
+    return;
   }
 
-}
+  // Name validation
+  if (this.name.trim().length < 3) {
+    alert("Name must contain at least 3 characters");
+    return;
+  }
+
+  // Email validation
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  if (!emailPattern.test(this.email)) {
+    alert("Please enter a valid email address");
+    return;
+  }
+
+  // Password validation
+  if (this.password.length < 6) {
+    alert("Password must be at least 6 characters");
+    return;
+  }
+
+  this.auth.register({
+    name: this.name,
+    email: this.email,
+    password: this.password
+  });
+
+  alert("Registration Successful");
+  this.router.navigate(['/login']);
+}}

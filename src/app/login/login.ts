@@ -26,20 +26,28 @@ private router:Router
 
 ){}
 
-login(){
+login() {
 
-const success=this.auth.login(this.email,this.password);
+  if (!this.email || !this.password) {
+    alert("Please fill all fields");
+    return;
+  }
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-if(success){
+  if (!emailPattern.test(this.email)) {
+    alert("Please enter a valid email address");
+    return;
+  }
+  if (this.password.length < 6) {
+    alert("Password must be at least 6 characters");
+    return;
+  }
 
-this.router.navigate(['/home']);
+  const success = this.auth.login(this.email, this.password);
 
-}
-
-else{
-
-alert("Invalid Credentials");
-
-}
-
+  if (success) {
+    this.router.navigate(['/home']);
+  } else {
+    alert("Invalid email or password");
+  }
 }}
