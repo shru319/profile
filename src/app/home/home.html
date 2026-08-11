@@ -1,37 +1,54 @@
-<div class="background">
+<div class="home">
+  <div class="header">
 
-    <div class="card">
+    <div class="student-details">
 
-        <h1 class="title">🎓 Student Portal</h1>
-
-        <img
+      <img
         src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
-        alt="Profile">
+        alt="Student">
 
-        <h2>Welcome, {{user.name}}</h2>
-
-        <p><strong>Email:</strong> {{user.email}}</p>
-
-        <p>Welcome to the Student Registration System</p>
-
-        <div class="details">
-
-            <div class="box">
-                <h3>Course</h3>
-                <p>Angular Development</p>
-            </div>
-
-            <div class="box">
-                <h3>Status</h3>
-                <p>Active</p>
-            </div>
-
-        </div>
-
-        <button class="logout-btn" (click)="logout()">
-            Logout
-        </button>
+      <p>{{ user.email }}</p>
 
     </div>
+    <h1>Student Portal</h1>
+    <button class="logout-btn" (click)="logout()">
+      Logout
+    </button>
+
+  </div>
+  <div class="welcome">
+
+    <h2>Welcome, {{ user.name }}</h2>
+
+  </div>
+  <div class="options">
+
+    <div
+      class="option"
+      routerLink="/attendance">
+
+      Attendance
+
+    </div>
+
+
+    <div
+      class="option"
+      routerLink="/course">
+
+      Enrolled Courses
+
+    </div>
+
+
+    <div
+      class="option"
+      routerLink="/certifications">
+
+      Certifications
+
+    </div>
+
+  </div>
 
 </div>

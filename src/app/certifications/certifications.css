@@ -1,0 +1,85 @@
+.page {
+  min-height: 100vh;
+
+  background: #e3f2fd;
+
+  text-align: center;
+
+  padding-top: 80px;
+}
+
+.page h1 {
+  color: #1565c0;
+
+  font-size: 35px;
+
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #666;
+
+  margin-bottom: 35px;
+}
+
+.certification-container {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 30px;
+
+  flex-wrap: wrap;
+}
+
+.certification-card {
+  width: 280px;
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.icon {
+  font-size: 45px;
+}
+
+.certification-card h2 {
+  color: #1565c0;
+
+  font-size: 20px;
+}
+
+.number {
+  font-size: 40px;
+
+  font-weight: bold;
+
+  color: #1565c0;
+
+  margin-top: 15px;
+}
+
+button {
+  margin-top: 35px;
+
+  padding: 10px 20px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #1565c0;
+
+  color: white;
+
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0d47a1;
+}

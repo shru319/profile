@@ -29,22 +29,16 @@ export class RegisterComponent{
     alert("Please fill all fields");
     return;
   }
-
-  // Name validation
   if (this.name.trim().length < 3) {
     alert("Name must contain at least 3 characters");
     return;
   }
-
-  // Email validation
   const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
   if (!emailPattern.test(this.email)) {
     alert("Please enter a valid email address");
     return;
   }
-
-  // Password validation
   if (this.password.length < 6) {
     alert("Password must be at least 6 characters");
     return;

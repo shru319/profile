@@ -1,0 +1,55 @@
+.page {
+  min-height: 100vh;
+
+  background: #e3f2fd;
+
+  text-align: center;
+
+  padding-top: 80px;
+}
+
+.page h1 {
+  color: #1565c0;
+
+  margin-bottom: 30px;
+}
+
+.card {
+  width: 400px;
+
+  margin: auto;
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.percentage {
+  font-size: 50px;
+
+  color: green;
+
+  font-weight: bold;
+
+  margin: 20px;
+}
+
+button {
+  margin-top: 25px;
+
+  padding: 10px 20px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #1565c0;
+
+  color: white;
+
+  cursor: pointer;
+}
