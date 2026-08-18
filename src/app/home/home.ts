@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
 import { Router,RouterLink } from '@angular/router'
 import { AuthService } from '../auth.service';
 
@@ -6,7 +7,7 @@ import { AuthService } from '../auth.service';
 
 selector:'app-home',
 standalone:true,
-imports:[RouterLink],
+imports:[CommonModule,RouterLink],
 templateUrl:'./home.html',
 styleUrls:['./home.css']
 

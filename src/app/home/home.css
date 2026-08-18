@@ -3,163 +3,117 @@
   padding: 0;
   box-sizing: border-box;
   font-family: Arial, sans-serif;
+
+
 }
 
 .home {
   min-height: 100vh;
-
-  background-image:
-    url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600");
-
   background-size: cover;
-
-  background-position: center;
-
+  text-align: center;
+  background-position: center ;
   background-attachment: fixed;
 }
 .header {
   height: 150px;
-
   background: #1565c0;
-
   border-bottom: 2px solid #1565c0;
-
   display: flex;
-
   align-items: center;
-
   justify-content: center;
-
   position: relative;
 }
 .student-details {
   position: absolute;
-
   left: 30px;
-
   top: 15px;
-
   text-align: center;
 }
 
 
 .student-details img {
   width: 85px;
-
   height: 85px;
-
   border-radius: 50%;
-
   border: 3px solid #1565c0;
-
   display: block;
-
   margin: auto;
 }
 
 
 .student-details p {
   margin-top: 7px;
-
   font-size: 14px;
-
   color: white;
 }
 
 .header h1 {
   color:white;
-
   font-size: 38px;
-
   text-transform: capitalize;
 }
 
 .logout-btn {
   position: absolute;
-
   right: 30px;
-
   top: 45px;
-
   padding: 10px 20px;
-
   background: white;
-
   color: #1565c0;
-
   border: 2px solid #1565c0;
-
   border-radius: 6px;
-
   font-size: 15px;
-
   font-weight: bold;
-
   cursor: pointer;
 }
 
 
 .logout-btn:hover {
   background: #1565c0;
-
   color: white;
 }
 
 .welcome {
   text-align: center;
-
   margin-top: 30px;
 }
 
 
 .welcome h2 {
   color: #1565c0;
-
   font-size: 28px;
 }
 
 .options {
-  display: flex;
-
-  flex-direction: column;
-
-  align-items: center;
-
-  gap: 30px;
-
-  margin-top: 45px;
+  width:500px;
+  margin: 50px auto;
+  display: grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
 }
 
 
 .option {
-  width: 250px;
-
-  padding: 18px;
-
-  text-align: center;
-
+  height: 90px;
   background: white;
-
+  display:flex;
   border: 2px solid #1565c0;
-
+  align-items: center;
   border-radius: 6px;
-
+  justify-content: center;
   color: #1565c0;
-
-  font-size: 19px;
-
-  font-weight: bold;
-
   cursor: pointer;
-
   transition: 0.2s;
+}
+
+.option h3{
+  font-size: 24px;
+  margin:0;
 }
 
 
 .option:hover {
   background: #1565c0;
-
   color: white;
-
   transform: scale(1.03);
 }

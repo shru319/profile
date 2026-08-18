@@ -1,18 +1,12 @@
 import { Routes } from '@angular/router';
-
 import { RegisterComponent } from './register/register';
-
 import { LoginComponent } from './login/login';
-
 import { HomeComponent } from './home/home';
-
-import { AttendanceComponent } from './attendance/attendance';
-
+import { Attendance } from './attendance/attendance';
 import { CourseComponent } from './course/course';
-
 import { CertificationsComponent } from './certifications/certifications';
-
-
+import { EventsComponent } from './events/events';
+import { AnnouncementsComponent } from './announcements/announcements';
 export const routes: Routes = [
 
   {
@@ -38,7 +32,7 @@ export const routes: Routes = [
 
   {
     path: 'attendance',
-    component: AttendanceComponent
+    component: Attendance
   },
 
   {
@@ -49,6 +43,14 @@ export const routes: Routes = [
   {
     path: 'certifications',
     component: CertificationsComponent
-  }
+  },
+  {
+    path: 'events',
+    component: EventsComponent
+  },
+  {
+    path: 'announcements',
+    component: AnnouncementsComponent
+  },
 
 ];

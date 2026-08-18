@@ -1,15 +1,12 @@
-body{
-background:#f5f5f5;
-}
+.box{
 
-.container{
 width:320px;
 margin:100px auto;
 padding:20px;
 box-shadow:0 0 8px gray;
 text-align:center;
-}
 
+}
 input{
 
 width:90%;
@@ -17,22 +14,16 @@ padding:10px;
 margin:10px;
 
 }
-h2{
-    margin-bottom:20px
-}
 
 button{
 
 width:95%;
 padding:10px;
-background:green;
+background:blue;
 color:white;
 border:none;
 
 }
 button:hover{
-    background:darkgreen;
-}
-a{
-    text-decoration:none;
+    background:darkblue;
 }

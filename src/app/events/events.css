@@ -1,0 +1,52 @@
+.page{
+    padding-top: 10px;
+    text-align: center;
+    background:#f4f7fb;
+    min-height: 100vh;
+    box-sizing:content-box;
+}
+h1{
+    color:#1565c0;
+}
+.events{
+    width:700px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.event-card{
+    background:white;
+    padding:10px;
+    border-radius:1px;
+    box-shadow:0 3px 8px #ccc;
+    text-align:center;
+}
+.event-card img{
+    width: 300px;
+    height:100x;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.event-card h2{
+    color:#04090f;
+    margin:15px 0 10px;
+}
+.event-card p{
+    margin:18px;
+}
+.button{
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #1565c0;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1565c0;
+}

@@ -11,7 +11,6 @@ import { RouterLink } from '@angular/router';
 export class CertificationsComponent {
 
   pendingCertifications = 3;
-
   enrolledCertifications = 2;
 
 }

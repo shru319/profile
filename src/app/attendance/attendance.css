@@ -1,55 +1,51 @@
 .page {
   min-height: 100vh;
-
   background: #e3f2fd;
-
   text-align: center;
-
-  padding-top: 80px;
+  padding-top: 40px;
 }
-
 .page h1 {
   color: #1565c0;
-
-  margin-bottom: 30px;
+  margin-bottom: 50px;
 }
-
-.card {
-  width: 400px;
-
-  margin: auto;
-
+.attendance-container{
+  display:flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+}
+.attendance-card,.attendance-details{
+  width:350px;
+  min-height: 220px;
+  padding:25px;
+  border-radius:10px ;
+  box-shadow:0 2px 8px #ccc ;
   background: white;
-
-  padding: 30px;
-
-  border-radius: 15px;
-
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
 }
-
-.percentage {
+.attendance-card h2,.attendance-details h2{
+  color: #315a31;
+}
+.attendance-card h3{
   font-size: 50px;
-
-  color: green;
-
-  font-weight: bold;
-
-  margin: 20px;
+  color:green;
+  margin:20px;
 }
-
-button {
-  margin-top: 25px;
-
-  padding: 10px 20px;
-
-  border: none;
-
-  border-radius: 8px;
-
-  background: #1565c0;
-
-  color: white;
-
-  cursor: pointer;
+.attendance-details{
+  text-align: center;
+}
+.attendance-details p{
+  font-size:18px ;
+  margin: 20px;
+  text-align: left;
+}
+.page button{
+  display: block;
+  margin:50px auto ;
+  padding:14px 60px ;
+  background:#1565c0 ;
+  color:white;
+  border:none ;
+  border-radius:6px ;
+  font-size: 16px;
+  cursor:pointer;
 }
